@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+/* TherapAI design tokens
+   Palet sage diambil dari palet "Soothing Green" yang diberikan.
+   Warna lain diambil dari desain Figma. */
+@theme {
+  --color-cream: #f5f2ea;
+  --color-paper: #fdfcf7;
+  --color-sage-50: #e4ebdd;
+  --color-sage-100: #cad8c0;
+  --color-sage-200: #a9c3a5;
+  --color-sage-300: #7fa68a;
+  --color-sage-400: #5f8770;
+  --color-sage-500: #3e6655;
+  --color-brand: #1e6f61;
+  --color-forest: #1a3f3a;
+  --color-ink: #17382f;
+  --color-muted: #66807a;
+  --color-line: #d9dccd;
+  --color-danger: #e5544c;
+  --color-meter-green: #3dbb3d;
+  --color-meter-yellow: #f3d21a;
+  --color-meter-red: #e5372b;
+
+  --font-heading: "Manrope Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "DM Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-arabic: "Amiri", "Noto Naskh Arabic", "Traditional Arabic", serif;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background: var(--color-sage-100);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.25);
+    opacity: 0;
+  }
+}
+
+@keyframes pop-in {
+  0% {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  75% { transform: translateX(6px); }
+}
+
+@keyframes wave {
+  0%, 100% { transform: scaleY(0.3); }
+  50% { transform: scaleY(1); }
+}
