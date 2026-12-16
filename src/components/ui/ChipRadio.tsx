@@ -32,13 +32,14 @@ export function ChipRadio({
         onChange={() => onChange(value)}
         className="peer sr-only"
       />
+      {/* Urutan penting: asas < className daripada pemanggil < gaya "terpilih" (yang terakhir menang) */}
       <span
         className={cn(
           "flex cursor-pointer items-center justify-center rounded-full border border-forest/60 bg-paper text-forest transition-colors",
           "peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-brand",
           "peer-disabled:cursor-not-allowed peer-disabled:border-transparent peer-disabled:bg-sage-50 peer-disabled:text-muted/70 peer-disabled:line-through",
-          checked && checkedClassName,
           className,
+          checked && checkedClassName,
         )}
       >
         {children}
