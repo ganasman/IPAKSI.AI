@@ -24,7 +24,7 @@ export function HeroCard() {
         </ButtonLink>
         <ButtonLink href="/IPAKSI.AI" variant="white" size="sm">
           <Navigation className="size-3.5" />
-          {ms.today.startIPAKSI.AI}
+          {ms.today.startIPAKSIAI}
         </ButtonLink>
       </div>
       <Mascot className="absolute -bottom-2 -right-1 size-[116px]" />

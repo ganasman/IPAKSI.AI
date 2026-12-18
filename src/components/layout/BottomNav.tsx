@@ -9,7 +9,7 @@ import { cn } from "@/lib/cn";
 
 const tabs: { href: string; alias?: string; label: string; icon: React.ReactNode }[] = [
   { href: "/today", label: ms.nav.today, icon: <House className="size-6" /> },
-  { href: "/IPAKSI.AI", label: ms.nav.IPAKSI.AI, icon: <Sparkle className="size-6" /> },
+  { href: "/IPAKSI.AI", label: ms.nav.IPAKSI_AI, icon: <Sparkle className="size-6" /> },
   { href: "/sessions", alias: "/chat", label: ms.nav.sessions, icon: <CalendarDays className="size-6" /> },
   { href: "/profile", label: ms.nav.profile, icon: <CircleUser className="size-6" /> },
 ];
