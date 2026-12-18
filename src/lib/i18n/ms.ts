@@ -20,7 +20,7 @@ export const ms = {
   nav: {
     label: "Navigasi utama",
     today: "Hari Ini",
-    IPAKSI.AI: "IPAKSI.AI",
+    IPAKSI_AI: "IPAKSI.AI",
     sessions: "Sesi",
     profile: "Profil",
   },
@@ -79,7 +79,7 @@ export const ms = {
     heroTitle: "Ceritakan tentang hari anda.",
     heroBody: "Luahkan dalam ruang peribadi yang bebas daripada penghakiman.",
     startCall: "Mulakan panggilan",
-    startIPAKSI.AI: "Mulakan IPAKSI.AI",
+    startIPAKSIAI: "Mulakan IPAKSI.AI",
     checkIn: "Semakan anda",
     feelingTitle: "Bagaimana perasaan anda?",
     viewInsights: "Lihat Insight",

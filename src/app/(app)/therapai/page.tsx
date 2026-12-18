@@ -31,7 +31,7 @@ import { cn } from "@/lib/cn";
 
 type Modal = { kind: "share" | "rename" | "delete"; conv: Conversation } | null;
 
-export default function IPAKSI.AIPage() {
+export default function IPAKSIAIPage() {
   const router = useRouter();
   const auth = authStore.useValue();
   const state = chatStore.useValue();
