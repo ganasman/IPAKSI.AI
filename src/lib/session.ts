@@ -17,8 +17,8 @@ export interface SurveyState {
   answers: number[][];
 }
 
-export const authStore = createPersistedStore<AuthState>("therapai:auth");
-export const surveyStore = createPersistedStore<SurveyState>("therapai:survey");
+export const authStore = createPersistedStore<AuthState>("IPAKSI.AI:auth");
+export const surveyStore = createPersistedStore<SurveyState>("IPAKSI.AI:survey");
 
 export function nameFromIdentifier(identifier: string) {
   const trimmed = identifier.trim();
@@ -34,5 +34,5 @@ export function signOut() {
 
 /** Bacaan perasaan terkini daripada AI (mock). */
 export const feelingStore = createPersistedStore<FeelingReading & { updatedAt: number }>(
-  "therapai:feeling",
+  "IPAKSI.AI:feeling",
 );

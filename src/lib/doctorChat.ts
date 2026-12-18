@@ -12,7 +12,7 @@ export interface DoctorMessage {
   read?: boolean;
 }
 
-const store = createPersistedStore<Record<string, DoctorMessage[]>>("therapai:doctorchats");
+const store = createPersistedStore<Record<string, DoctorMessage[]>>("IPAKSI.AI:doctorchats");
 const uid = () => Math.random().toString(36).slice(2, 9) + Date.now().toString(36);
 
 export function useDoctorChat(doctorId: string): DoctorMessage[] | null {

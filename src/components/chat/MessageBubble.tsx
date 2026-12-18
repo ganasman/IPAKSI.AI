@@ -27,7 +27,7 @@ export function MessageBubble({
           mine ? "rounded-br-md bg-sage-100 text-forest" : "rounded-bl-md border border-line bg-white",
         )}
       >
-        <span className="sr-only">{mine ? "Anda: " : "TherapAI: "}</span>
+        <span className="sr-only">{mine ? "Anda: " : "IPAKSI.AI: "}</span>
         {message.text}
       </p>
     </div>

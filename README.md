@@ -1,4 +1,4 @@
-# TherapAI (FE)
+# IPAKSI.AI (FE)
 
 Next.js (App Router) + TypeScript + Tailwind v4. Mobile-first, UI Bahasa Melayu, semua data mock (localStorage).
 
@@ -17,7 +17,7 @@ membolehkan anda mencuba panggilan. "Set semula data demo" di Tetapan memadam se
 | `/`, `/welcome`, `/login/patient`, `/login/doctor` | Splash, sambutan, log masuk |
 | `/questionnaire`, `/questionnaire/done` | Soal selidik 5 langkah |
 | `/today` | Beranda (meter perasaan, waktu solat, zikir, Ruang Tenang, sesi) |
-| `/therapai` | Chat AI + sidebar riwayat + meter + soalan "berjumpa ahli terapi?" |
+| `/IPAKSI.AI` | Chat AI + sidebar riwayat + meter + soalan "berjumpa ahli terapi?" |
 | `/emergency` | Bantuan segera (kiraan mundur 999, kenalan pelan keselamatan) |
 | `/sessions`, `/sessions/book/[doctor]`, `/sessions/[id]` (+`/reschedule`, `/share`, `/recap`), `/sessions/history`, `/sessions/timetable` | Modul sesi |
 | `/call/[id]` | Panggilan suara/video (`instant` = panggilan segera) |
@@ -53,11 +53,11 @@ membolehkan anda mencuba panggilan. "Set semula data demo" di Tetapan memadam se
 8. Panggilan suara/video sebenar (WebRTC/Agora/Twilio), notifikasi push, auth sebenar: tahap BE.
 
 ## Nota doktor
-- Data doktor ada dalam `lib/portal.ts` (kunci `therapai:portal-v2`). `usePortal()` menggabungkan tempahan pesakit aplikasi (`therapai:sessions`) untuk doktor yang sama sebagai pesakit `me`. Terima/tolak/selesai menulis semula ke store pesakit.
-- Selepas seorang doktor log masuk pada peranti ini, pemasa auto-terima mock di sisi pasien dimatikan (kunci `therapai:doctor-device`). Doktor yang memutuskan.
+- Data doktor ada dalam `lib/portal.ts` (kunci `IPAKSI.AI:portal-v2`). `usePortal()` menggabungkan tempahan pesakit aplikasi (`IPAKSI.AI:sessions`) untuk doktor yang sama sebagai pesakit `me`. Terima/tolak/selesai menulis semula ke store pesakit.
+- Selepas seorang doktor log masuk pada peranti ini, pemasa auto-terima mock di sisi pasien dimatikan (kunci `IPAKSI.AI:doctor-device`). Doktor yang memutuskan.
 - Permintaan akses data daripada doktor ke pesakit `me` muncul di skrin perkongsian pasien (`lib/consent.ts`, medan `requested`). Tugasan yang ditetapkan doktor muncul di `/profile/care`. Ringkasan yang dihantar doktor menggantikan teks rekap contoh pada rekap pasien.
 - PIN disimpan sebagai cincang bergaram dalam localStorage (mock). BE mesti mengesahkan PIN dan menghadkan percubaan di pelayan.
 - Face ID / cap jari ialah simulasi. Sokongan sebenar guna WebAuthn.
-- Intervensi dan semakan check-in ada dalam `lib/care.ts` (`therapai:care-v1`). Kandungan agama (doa) wajib disemak ustaz; sumber/bilangan bacaan dalam desain perlu disahkan.
+- Intervensi dan semakan check-in ada dalam `lib/care.ts` (`IPAKSI.AI:care-v1`). Kandungan agama (doa) wajib disemak ustaz; sumber/bilangan bacaan dalam desain perlu disahkan.
 - Butang "Demo" (hanya mod dev): mulakan sesi sekarang pada ikhtisar pesakit, dan simulasi panggilan masuk pada Hari Ini.
 - Sorotan panggilan ialah draf AI tiruan, hanya muncul jika pesakit bersetuju dengan rakaman. Hanya sorotan yang diluluskan doktor dimaksudkan masuk ke rekod pesakit.

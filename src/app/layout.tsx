@@ -7,7 +7,7 @@ import "./globals.css";
 import { ms } from "@/lib/i18n/ms";
 
 export const metadata: Metadata = {
-  title: "TherapAI",
+  title: "IPAKSI.AI",
   description: ms.meta.description,
 };
 

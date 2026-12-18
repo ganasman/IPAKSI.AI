@@ -38,7 +38,7 @@ const PENDING_MS = 6000;
 /** Dalam mock, Dr. Esa menolak permintaan supaya aliran "ditolak -> minta semula" boleh dicuba. */
 const DECLINING_DOCTOR = "esa";
 
-const sessionsStore = createPersistedStore<StoredSession[]>("therapai:sessions");
+const sessionsStore = createPersistedStore<StoredSession[]>("IPAKSI.AI:sessions");
 const uid = () => "s" + Math.random().toString(36).slice(2, 8) + Date.now().toString(36);
 
 function atTime(base: Date, hhmm: string) {
@@ -102,7 +102,7 @@ export function useSessions(): Session[] | null {
     // Jika ada doktor pada peranti ini, doktor yang memutuskan (bukan pemasa mock)
     let doctorHere = false;
     try {
-      doctorHere = !!window.localStorage.getItem("therapai:doctor-device");
+      doctorHere = !!window.localStorage.getItem("IPAKSI.AI:doctor-device");
     } catch {
       // abaikan
     }

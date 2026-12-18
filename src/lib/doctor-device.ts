@@ -11,7 +11,7 @@ export interface DoctorDevice {
   setupSeen: boolean;
 }
 
-export const deviceStore = createPersistedStore<DoctorDevice>("therapai:doctor-device");
+export const deviceStore = createPersistedStore<DoctorDevice>("IPAKSI.AI:doctor-device");
 
 const bytesToHex = (bytes: Uint8Array) => [...bytes].map((b) => b.toString(16).padStart(2, "0")).join("");
 

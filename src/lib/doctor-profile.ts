@@ -16,8 +16,8 @@ export interface DoctorPrefs {
   islamic: boolean;
 }
 
-const profileStore = createPersistedStore<Partial<DoctorProfile>>("therapai:doctor-profile");
-const prefsStore = createPersistedStore<Partial<DoctorPrefs>>("therapai:doctor-prefs");
+const profileStore = createPersistedStore<Partial<DoctorProfile>>("IPAKSI.AI:doctor-profile");
+const prefsStore = createPersistedStore<Partial<DoctorPrefs>>("IPAKSI.AI:doctor-prefs");
 
 const defaultProfile = (): DoctorProfile => ({ title: ms.dr.profile.defaultTitle, email: "", phone: "", clinic: "" });
 const defaultPrefs: DoctorPrefs = { sessionReminders: true, aiAlerts: true, islamic: true };

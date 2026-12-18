@@ -1,7 +1,7 @@
 import { Target } from "lucide-react";
 import { ms } from "@/lib/i18n/ms";
 
-/** Cadangan fokus sesi daripada TherapAI (mock). */
+/** Cadangan fokus sesi daripada IPAKSI.AI (mock). */
 export function SessionFocusCard() {
   return (
     <section aria-labelledby="focus-title">

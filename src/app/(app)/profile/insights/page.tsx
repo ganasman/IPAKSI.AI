@@ -9,7 +9,7 @@ import { average, checkInsInRange, commonSleep, topPatterns, useCheckIns } from 
 import { addDays, formatDateShort, parseISODate, startOfDay } from "@/lib/date";
 import { ms } from "@/lib/i18n/ms";
 
-/** Skor meter perasaan TherapAI (mock) untuk 7 hari terakhir. */
+/** Skor meter perasaan IPAKSI.AI (mock) untuk 7 hari terakhir. */
 const FEELING_SERIES = [52, 47, 49, 41, 38, 36, 34];
 
 export default function InsightsPage() {

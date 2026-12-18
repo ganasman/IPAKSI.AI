@@ -15,7 +15,7 @@ export interface RecapState {
   review?: Review;
 }
 
-const store = createPersistedStore<Record<string, RecapState>>("therapai:recaps");
+const store = createPersistedStore<Record<string, RecapState>>("IPAKSI.AI:recaps");
 
 const initial = (): RecapState => ({ goals: ms.recap.goals.map((_, i) => i < 2) });
 

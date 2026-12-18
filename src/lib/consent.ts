@@ -30,7 +30,7 @@ export const defaultConsent: Consent = {
   requested: [],
 };
 
-const consentStore = createPersistedStore<Record<string, Consent>>("therapai:consent");
+const consentStore = createPersistedStore<Record<string, Consent>>("IPAKSI.AI:consent");
 
 export function useConsent(doctorId: string): Consent | undefined {
   const all = consentStore.useValue();

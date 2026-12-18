@@ -1,6 +1,6 @@
 "use client";
 
-const PREFIX = "therapai:";
+const PREFIX = "IPAKSI.AI:";
 
 function keys() {
   const out: string[] = [];
@@ -31,7 +31,7 @@ export function exportAllData() {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
-  a.download = "therapai-data.json";
+  a.download = "ipaksi.ai-data.json";
   a.click();
   URL.revokeObjectURL(url);
 }

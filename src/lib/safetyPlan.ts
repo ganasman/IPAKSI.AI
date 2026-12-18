@@ -17,6 +17,6 @@ export interface SafetyPlan {
 
 export const emptyPlan: SafetyPlan = { warning: "", calming: "", safeEnv: "", contacts: [] };
 
-export const safetyStore = createPersistedStore<SafetyPlan>("therapai:safetyplan");
+export const safetyStore = createPersistedStore<SafetyPlan>("IPAKSI.AI:safetyplan");
 
 export const telHref = (phone: string) => `tel:${phone.replace(/[^\d+]/g, "")}`;

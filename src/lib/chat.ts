@@ -31,7 +31,7 @@ export interface ChatState {
   conversations: Conversation[];
 }
 
-export const chatStore = createPersistedStore<ChatState>("therapai:chat");
+export const chatStore = createPersistedStore<ChatState>("IPAKSI.AI:chat");
 
 const uid = () => Math.random().toString(36).slice(2, 9) + Date.now().toString(36);
 const HOUR = 3_600_000;

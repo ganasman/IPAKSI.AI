@@ -67,7 +67,7 @@ export interface CareState {
   audit: { chats: number; appropriate: number; flagged: number };
 }
 
-const store = createPersistedStore<CareState>("therapai:care-v1");
+const store = createPersistedStore<CareState>("IPAKSI.AI:care-v1");
 const uid = () => Math.random().toString(36).slice(2, 9) + Date.now().toString(36);
 
 function seed(now = Date.now()): CareState {

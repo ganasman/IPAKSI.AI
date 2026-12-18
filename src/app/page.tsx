@@ -31,7 +31,7 @@ export default function SplashPage() {
       <Arcs className="absolute -left-16 -top-16 size-72 -scale-x-100 text-white/30" />
       <Arcs className="absolute -bottom-16 -right-16 size-80 -scale-y-100 text-white/30" />
       <h1 className="relative font-heading text-5xl font-semibold tracking-tight">
-        TherapAI
+        IPAKSI.AI
         <Sparkle className="absolute -right-6 -top-1 size-5" />
       </h1>
       <p className="mt-1 font-heading text-lg font-light text-white/90">{ms.splash.tagline}</p>

@@ -29,7 +29,7 @@ export interface Patient {
   since: number;
   score: number;
   prevScore: number;
-  /** Amaran bahaya daripada TherapAI (cap masa), jika ada */
+  /** Amaran bahaya daripada IPAKSI.AI (cap masa), jika ada */
   alertAt?: number;
   contacted?: boolean;
   phone: string;
@@ -133,7 +133,7 @@ export interface PortalState {
   appExtras?: Record<string, Partial<PortalSession>>;
 }
 
-const store = createPersistedStore<PortalState>("therapai:portal-v2");
+const store = createPersistedStore<PortalState>("IPAKSI.AI:portal-v2");
 const uid = () => Math.random().toString(36).slice(2, 9) + Date.now().toString(36);
 const none: PatientConsent = {
   moodTrends: false, chatSummary: false, pastRecaps: false, checkIns: false, voiceNotes: false,

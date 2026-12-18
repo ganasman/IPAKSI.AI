@@ -86,7 +86,7 @@ export function ConversationDrawer({
         >
           <div className="flex items-center justify-between px-4 pb-3 pt-5">
             <p className="flex items-start gap-0.5 font-heading text-lg font-bold text-forest">
-              TherapAI
+              IPAKSI.AI
               <Sparkle className="size-2.5" />
             </p>
             <button

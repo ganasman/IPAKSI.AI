@@ -9,7 +9,7 @@ export interface JournalEntry {
   text: string;
 }
 
-const store = createPersistedStore<JournalEntry[]>("therapai:journal");
+const store = createPersistedStore<JournalEntry[]>("IPAKSI.AI:journal");
 
 export function useJournal(): JournalEntry[] | undefined {
   const v = store.useValue();

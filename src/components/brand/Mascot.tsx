@@ -1,7 +1,7 @@
 import { useId } from "react";
 import { cn } from "@/lib/cn";
 
-/** Maskot bulat TherapAI. Hiasan sahaja (aria-hidden). */
+/** Maskot bulat IPAKSI.AI. Hiasan sahaja (aria-hidden). */
 export function Mascot({
   className,
   mood = "smile",

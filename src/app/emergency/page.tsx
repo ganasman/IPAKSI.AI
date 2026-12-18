@@ -39,7 +39,7 @@ export default function EmergencyPage() {
   const startHold = useCallback(() => {
     setHolding(true);
     clearTimeout(holdTimer.current);
-    holdTimer.current = setTimeout(() => router.replace("/therapai"), HOLD_MS);
+    holdTimer.current = setTimeout(() => router.replace("/IPAKSI.AI"), HOLD_MS);
   }, [router]);
 
   const stopHold = useCallback(() => {

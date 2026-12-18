@@ -20,7 +20,7 @@ export const ms = {
   nav: {
     label: "Navigasi utama",
     today: "Hari Ini",
-    therapai: "TherapAI",
+    IPAKSI.AI: "IPAKSI.AI",
     sessions: "Sesi",
     profile: "Profil",
   },
@@ -29,7 +29,7 @@ export const ms = {
     skip: "Ketik untuk teruskan",
   },
   welcome: {
-    title: "Selamat datang ke TherapAI",
+    title: "Selamat datang ke IPAKSI.AI",
     subtitle: "Psikoterapi disokong AI, dipandu oleh doktor anda.",
     question: "Bagaimana anda ingin log masuk?",
     asDoctor: "Log masuk sebagai Doktor",
@@ -58,7 +58,7 @@ export const ms = {
     forgotHelp:
       "Hubungi doktor anda atau pentadbir untuk menetapkan semula kata laluan.",
     submit: "Log masuk",
-    newHere: "Baru di TherapAI? Minta kod jemputan daripada doktor anda.",
+    newHere: "Baru di IPAKSI.AI? Minta kod jemputan daripada doktor anda.",
     errorEmpty: "Sila isi semua ruangan untuk log masuk.",
   },
   survey: {
@@ -75,11 +75,11 @@ export const ms = {
   },
   today: {
     greeting: "Apa khabar anda,",
-    heroEyebrow: "TherapAI ada di sini",
+    heroEyebrow: "IPAKSI.AI ada di sini",
     heroTitle: "Ceritakan tentang hari anda.",
     heroBody: "Luahkan dalam ruang peribadi yang bebas daripada penghakiman.",
     startCall: "Mulakan panggilan",
-    startTherapai: "Mulakan TherapAI",
+    startIPAKSI.AI: "Mulakan IPAKSI.AI",
     checkIn: "Semakan anda",
     feelingTitle: "Bagaimana perasaan anda?",
     viewInsights: "Lihat Insight",
@@ -112,7 +112,7 @@ export const ms = {
     help: "Bantuan & Maklum Balas",
   },
   chat: {
-    title: "TherapAI",
+    title: "IPAKSI.AI",
     openHistory: "Buka riwayat perbualan",
     closeHistory: "Tutup riwayat perbualan",
     emergencyLink: "Bantuan segera",
@@ -126,9 +126,9 @@ export const ms = {
     send: "Hantar mesej",
     attach: "Lampirkan fail",
     attachSoon: "Lampiran belum tersedia dalam versi ini.",
-    typing: "TherapAI sedang menaip",
+    typing: "IPAKSI.AI sedang menaip",
     today: "Hari Ini",
-    disclaimer: "TherapAI bukan pengganti doktor. Dalam kecemasan, hubungi 999.",
+    disclaimer: "IPAKSI.AI bukan pengganti doktor. Dalam kecemasan, hubungi 999.",
     aiReplies: [
       "Terima kasih kerana berkongsi. Boleh ceritakan lebih lanjut apa yang paling membebankan fikiran anda?",
       "Saya faham, itu pasti tidak mudah. Apa yang anda rasa dalam badan atau fikiran ketika perkara itu berlaku?",
@@ -185,7 +185,7 @@ export const ms = {
     contactTherapist: "Hubungi ahli terapi saya",
     safe: "Saya selamat. Tahan untuk batal.",
     safeHolding: "Teruskan menahan…",
-    footer: "TherapAI bukan pengganti rawatan kecemasan.",
+    footer: "IPAKSI.AI bukan pengganti rawatan kecemasan.",
   },
   sessions: {
     findTitle: "Cari Ahli Terapi Anda di Sini!",
@@ -215,7 +215,7 @@ export const ms = {
     focusTitle: "Fokus sesi",
     focusHeading: "Tekanan dan Pemikiran Berlebihan",
     focusBody:
-      "Berdasarkan corak dan aktiviti terkini anda, TherapAI mencadangkan meneroka tekanan dan pemikiran berlebihan dalam sesi ini. Cadangan ini dijana dengan panduan ahli terapi berlesen untuk menyokong perbualan yang lebih bermakna.",
+      "Berdasarkan corak dan aktiviti terkini anda, IPAKSI.AI mencadangkan meneroka tekanan dan pemikiran berlebihan dalam sesi ini. Cadangan ini dijana dengan panduan ahli terapi berlesen untuk menyokong perbualan yang lebih bermakna.",
     focusTags: ["Tekanan Kerja", "Pemikiran Berulang", "Strategi Mengatasi"],
     rating: (r: string) => `Penilaian ${r}`,
   },
@@ -277,7 +277,7 @@ export const ms = {
     change: "Ubah",
     moodTrends: "Trend & corak mood",
     moodTrendsDesc: "Carta 7 hari dan corak seperti tidur atau beban kerja anda",
-    chatSummary: "Ringkasan chat TherapAI",
+    chatSummary: "Ringkasan chat IPAKSI.AI",
     chatSummaryDesc: "Tema utama sahaja, bukan chat penuh anda",
     pastRecaps: "Rekap sesi lepas",
     pastRecapsDesc: "Ringkasan dan matlamat, termasuk daripada ahli terapi lain",
@@ -374,7 +374,7 @@ export const ms = {
     stressAvg: "Purata tekanan",
     sleepUsual: "Tidur biasa",
     noData: "Tiada data",
-    feelingTrend: "Meter perasaan TherapAI",
+    feelingTrend: "Meter perasaan IPAKSI.AI",
     feelingTrendNote: "Skor lebih rendah bermakna lebih tenang.",
     patterns: "Perkara yang sering anda sebut",
     historyTitle: "Sejarah check-in",
@@ -586,7 +586,7 @@ export const ms = {
     noSharing: "Anda belum berkongsi apa-apa dengan mana-mana doktor.",
     voiceNotes: "Nota suara",
     moodTrends: "Trend & corak mood",
-    chatSummary: "Ringkasan chat TherapAI",
+    chatSummary: "Ringkasan chat IPAKSI.AI",
     pastRecaps: "Rekap sesi lepas",
     checkIns: "Jawapan check-in harian",
     interventionProgress: "Kemajuan intervensi",
@@ -612,15 +612,15 @@ export const ms = {
     faqTitle: "Soalan lazim",
     faq: [
       {
-        q: "Adakah TherapAI pengganti doktor?",
-        a: "Tidak. TherapAI ialah pembantu sokongan. Ia tidak membuat diagnosis dan bukan pengganti rawatan profesional.",
+        q: "Adakah IPAKSI.AI pengganti doktor?",
+        a: "Tidak. IPAKSI.AI ialah pembantu sokongan. Ia tidak membuat diagnosis dan bukan pengganti rawatan profesional.",
       },
       {
         q: "Siapa boleh melihat data saya?",
         a: "Hanya apa yang anda benarkan. Anda boleh mengubah perkongsian pada bila-bila masa di Kawalan Data & Privasi.",
       },
       {
-        q: "Apa berlaku jika TherapAI mengesan bahaya?",
+        q: "Apa berlaku jika IPAKSI.AI mengesan bahaya?",
         a: "Anda akan dibawa ke skrin bantuan segera dengan pilihan menghubungi 999.",
       },
       {
@@ -661,7 +661,7 @@ export const ms = {
       offlineDesc: "Slot anda disembunyikan daripada pesakit.",
       alertsTitle: "Amaran Keselamatan",
       alertBody: (ago: string) =>
-        `TherapAI mengesan ungkapan berisiko ${ago}. Pesakit telah dibawa ke skrin bantuan segera.`,
+        `IPAKSI.AI mengesan ungkapan berisiko ${ago}. Pesakit telah dibawa ke skrin bantuan segera.`,
       call: "Hubungi",
       markContacted: "Tandakan telah dihubungi",
       contacted: "Telah dihubungi",
@@ -694,11 +694,11 @@ export const ms = {
     detail: {
       since: (d: string) => `Pesakit sejak ${d}`,
       alertTitle: "Amaran keselamatan",
-      meterTitle: "Meter perasaan (TherapAI)",
+      meterTitle: "Meter perasaan (IPAKSI.AI)",
       vsLastWeek: (diff: number) =>
         diff === 0 ? "Sama seperti minggu lepas." : diff < 0 ? `Turun ${Math.abs(diff)} mata berbanding minggu lepas.` : `Naik ${diff} mata berbanding minggu lepas.`,
       moodTitle: "Trend mood 7 hari",
-      themesTitle: "Tema perbualan TherapAI",
+      themesTitle: "Tema perbualan IPAKSI.AI",
       themesNote: "Tema utama sahaja, bukan chat penuh.",
       checkInsTitle: "Check-in harian",
       recapsTitle: "Rekap sesi lepas",
@@ -743,7 +743,7 @@ export const ms = {
       patient: "Pesakit",
       sharedData: "Data yang dikongsi pesakit",
       noneShared: "Pesakit belum berkongsi data untuk sesi ini.",
-      focus: "Fokus dicadangkan TherapAI",
+      focus: "Fokus dicadangkan IPAKSI.AI",
       startsIn: (d: string) => `Sesi bermula dalam ${d}`,
       startsNow: "Sesi boleh dimulakan sekarang",
       inProgress: "Sesi sedang berlangsung",
@@ -970,7 +970,7 @@ export const ms = {
       openSummary: "Buka ringkasan penuh",
       moodTitle: "Trend mood 7 hari",
       alertTitle: "Amaran keselamatan",
-      alertBody: "TherapAI mengesan bahasa berisiko. Semak segera.",
+      alertBody: "IPAKSI.AI mengesan bahasa berisiko. Semak segera.",
       reviewCrisis: "Semak sekarang",
     },
     consent: {
