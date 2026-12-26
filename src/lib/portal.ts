@@ -346,10 +346,12 @@ export function usePortal(): PortalState | null {
 export const getPatient = (s: PortalState, id: string) => s.patients.find((p) => p.id === id);
 
 export function doctorDisplayName(name: string | undefined) {
-  const n = (name ?? "").trim();
-  if (!n) return "Doktor";
-  const clean = n.charAt(0).toUpperCase() + n.slice(1);
-  return /^dr\.?\s/i.test(clean) ? clean : `Dr. ${clean}`;
+  const raw = (name ?? "").trim();
+  // Buang awalan "Dr." / "dr " (dengan atau tanpa titik/spasi). "draman" tidak dikira awalan.
+  const rest = raw.replace(/^dr(?:\.\s*|\s+)/i, "").trim();
+  if (!rest || /^dr\.?$/i.test(raw)) return "Doktor";
+  const titled = rest.replace(/(^|\s)(\S)/g, (_, sp, ch) => sp + ch.toUpperCase());
+  return `Dr. ${titled}`;
 }
 
 export function useDoctorName() {
