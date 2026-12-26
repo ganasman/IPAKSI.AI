@@ -14,7 +14,7 @@ export const defaultSettings: Settings = {
   showPrayerTimes: true,
 };
 
-const store = createPersistedStore<Partial<Settings>>("IPAKSI.AI:settings");
+const store = createPersistedStore<Partial<Settings>>("therapai:settings");
 
 export function useSettings(): Settings {
   return { ...defaultSettings, ...(store.useValue() ?? {}) };

@@ -1,6 +1,6 @@
 "use client";
 
-const PREFIX = "IPAKSI.AI:";
+const PREFIX = "therapai:";
 
 function keys() {
   const out: string[] = [];

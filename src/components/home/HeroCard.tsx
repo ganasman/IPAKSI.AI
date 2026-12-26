@@ -22,7 +22,7 @@ export function HeroCard() {
           <Phone className="size-3.5" />
           {ms.today.startCall}
         </ButtonLink>
-        <ButtonLink href="/IPAKSI.AI" variant="white" size="sm">
+        <ButtonLink href="/ipaksiai" variant="white" size="sm">
           <Navigation className="size-3.5" />
           {ms.today.startIPAKSIAI}
         </ButtonLink>
