@@ -78,7 +78,7 @@ export const ms = {
     heroEyebrow: "IPAKSI.AI ada di sini",
     heroTitle: "Ceritakan tentang hari anda.",
     heroBody: "Luahkan dalam ruang peribadi yang bebas daripada penghakiman.",
-    startCall: "Mulakan panggilan",
+    startCall: "Tempah sesi",
     startIPAKSIAI: "Mulakan IPAKSI.AI",
     checkIn: "Semakan anda",
     feelingTitle: "Bagaimana perasaan anda?",

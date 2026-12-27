@@ -18,7 +18,7 @@ export function HeroCard() {
         {ms.today.heroBody}
       </p>
       <div className="mt-5 flex max-w-[64%] flex-wrap gap-2">
-        <ButtonLink href="/call/instant" size="sm">
+        <ButtonLink href="/sessions" size="sm">
           <Phone className="size-3.5" />
           {ms.today.startCall}
         </ButtonLink>

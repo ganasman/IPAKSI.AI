@@ -347,9 +347,10 @@ export const getPatient = (s: PortalState, id: string) => s.patients.find((p) =>
 
 export function doctorDisplayName(name: string | undefined) {
   const raw = (name ?? "").trim();
-  // Buang awalan "Dr." / "dr " (dengan atau tanpa titik/spasi). "draman" tidak dikira awalan.
-  const rest = raw.replace(/^dr(?:\.\s*|\s+)/i, "").trim();
-  if (!rest || /^dr\.?$/i.test(raw)) return "Doktor";
+  // Buang awalan gelaran: dr / doktor / dokter / doctor, diikuti titik, spasi, "_" atau "-".
+  // Tanpa pemisah (cth. "draman", "doktoran") bukan awalan.
+  const rest = raw.replace(/^(?:dr|doktor|dokter|doctor)(?:\.\s*|[\s_-]+)/i, "").trim();
+  if (!rest || /^(?:dr|doktor|dokter|doctor)\.?$/i.test(raw)) return "Doktor";
   const titled = rest.replace(/(^|\s)(\S)/g, (_, sp, ch) => sp + ch.toUpperCase());
   return `Dr. ${titled}`;
 }
